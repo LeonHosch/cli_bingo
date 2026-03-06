@@ -1,0 +1,92 @@
+easy: Schmelze 16 Eisenbarren
+easy: Stelle eine komplette Eisenrüstung her
+easy: Stelle eine Eisenspitzhacke und Eisenaxt her
+easy: Sammle 32 Brot
+easy: Finde Lapislazuli
+easy: Baue ein Schild (Shield)
+easy: Stelle eine Angel her und fange einen Fisch
+easy: Sammle 5 Redstone
+easy: Baue ein Bücherregal
+easy: Zähme einen Wolf
+easy: Sammle 32 Kohle
+easy: Finde Gold
+easy: Stelle eine Uhr her
+easy: Stelle einen Kompass her
+easy: Sammle 32 Eisen
+easy: Baue eine Minecart
+easy: Stelle eine Schere her und schere ein Schaf
+easy: Sammle 32 Glas
+easy: Stelle eine Armbrust her
+easy: Baue ein Lagerfeuer
+easy: Sammle 16 Knochen
+easy: Sammle 32 Leder
+easy: Stelle eine Karte her
+easy: Baue eine Honigflasche
+easy: Sammle 16 Fäden (String)
+easy: Baue eine komplette Eisenrüstung für einen Mitspieler
+easy: Sammle 32 Steak
+easy: Baue eine vollständige Eisenwerkzeug-Ausrüstung
+easy: Finde eine Amethyst-Geode
+easy: Sammle 16 Kupfer
+
+medium: Finde Diamanten
+medium: Sammle 5 Diamanten
+medium: Stelle eine Diamantspitzhacke her
+medium: Baue einen Netherportal und betrete den Nether
+medium: Sammle 32 Netherquarz
+medium: Töte einen Enderman
+medium: Sammle eine Enderperle
+medium: Finde eine Nether Fortress
+medium: Töte einen Blaze
+medium: Sammle eine Blaze Rod
+medium: Stelle Blaze Powder her
+medium: Braue einen Trank
+medium: Stelle einen Fire Resistance Potion her
+medium: Sammle Magma Cream
+medium: Sammle eine Ghast Tear
+medium: Finde eine Bastion
+medium: Tausche mit Piglins
+medium: Sammle 32 Gold Nuggets aus Piglin Trading
+medium: Finde ein Dorf
+medium: Finde ein Schiffwrack
+medium: Finde eine Ruined Portal Struktur
+medium: Sammle eine verzauberte Buch aus einer Struktur
+medium: Stelle eine Enchantment Table her
+medium: Verzaubere ein Item
+medium: Sammle 32 Obsidian
+medium: Finde eine Lush Cave
+medium: Sammle Glow Berries
+medium: Finde einen Pillager Outpost
+medium: Töte einen Pillager Captain
+medium: Sammle einen Totem-Drop aus einem Raid
+
+hard: Sammle 15 Diamanten
+hard: Stelle eine komplette Diamantrüstung her
+hard: Verzaubere ein Diamantitem auf Level 30
+hard: Finde ein Stronghold
+hard: Aktiviere ein Endportal
+hard: Töte den Enderdragon
+hard: Finde eine End City
+hard: Sammle Elytra
+hard: Sammle einen Shulker Shell
+hard: Baue eine Shulker Box
+hard: Sammle einen Netherite Ingot
+hard: Upgrade ein Item zu Netherite
+hard: Sammle Ancient Debris
+hard: Finde ein Ocean Monument
+hard: Töte einen Guardian
+hard: Töte einen Elder Guardian
+hard: Töte einen Wither Skeleton
+hard: Sammle einen Wither Skull
+hard: Sammle zwei Wither Skulls
+hard: Spawne den Wither
+hard: Töte den Wither
+hard: Sammle einen Nether Star
+hard: Baue einen Beacon
+hard: Aktiviere einen Beacon
+hard: Sammle ein Totem of Undying
+hard: Töte einen Evoker
+hard: Finde ein Woodland Mansion
+hard: Gewinne einen Raid
+hard: Sammle einen Dragon Head
+hard: Sammle einen End Crystal
